@@ -2,7 +2,7 @@ Poniżej podaję przykłady tego co zrobiłem w różne czasy. Ale najpierw musz
 
 
 https://github.com/Clarus2137/robinw/ - repozitorium<br>
-https://clarus2137.github.io/robinw/ - wersja już zbudowana pośrednictwem GitHub Pages<br><br>
+https://clarus2137.github.io/robinw/ - wersja już zbudowana pośrednictwem GitHub Pages<br>
 
 To po prostu layout. Projekt darmowy (figma), jakich dużo są w sieci. Proszę nie zwracać uwagi na jakość grafiki, ponieważ skorzystałem z tego co zawiera sam projekt.<br><br>
 
