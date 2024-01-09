@@ -1,4 +1,4 @@
-Poniżej podaję przykłady tego co zrobiłem w różne czasy. Ale najpierw muszę coś wytłumaczyć. Większość moich projektów już nie istnieją. O tamtych podziejach i ich przyczynach napiszę w samym końcu tej wiadomości. I powiem szczerze, jestem z tego zadowolony. Ponieważ mieliśmy chłopaka na stanowisku designera, który tworzył po prostu okropne projekty. Ale coś z tego zostało.<br><br>
+Poniżej podaję przykłady tego co zrobiłem w różne czasy. Ale najpierw muszę coś wytłumaczyć. Ogólnie stworzyłem znacznie więcej projektów, ale one już po prostu nie istnieją przez sankcje, ponieważ ich większość była stworzona podczas pracy zdalnej w małej marketingowej agencji z Rosji. W sumie jestem po co najmniej 50 projektach w oparciu WordPress, OpenCart i własnej CMS tamtej agencji.<br><br>
 
 
 https://github.com/Clarus2137/robinw/ - repozitorium<br>
